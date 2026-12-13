@@ -45994,6 +45994,70 @@
       "title": "Automation Engineer - INTL India",
       "company": "Insight Global",
       "board": "indeed"
+    },
+    "adzuna:6002064963": {
+      "jobId": "adzuna:6002064963",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6002064963?utm_medium=api&utm_source=3be4c496",
+      "title": "SW Developer in Test (SDET) - C#, .net",
+      "company": "Siemens Healthineers",
+      "board": "indeed"
+    },
+    "adzuna:6001540780": {
+      "jobId": "adzuna:6001540780",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6001540780?utm_medium=api&utm_source=3be4c496",
+      "title": "Transformation Engineer (SDET)",
+      "company": "Vrinda International",
+      "board": "indeed"
+    },
+    "adzuna:6001432895": {
+      "jobId": "adzuna:6001432895",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6001432895?utm_medium=api&utm_source=3be4c496",
+      "title": "Associate SDET Analyst",
+      "company": "Global Payment Holding Company",
+      "board": "indeed"
+    },
+    "adzuna:6000990202": {
+      "jobId": "adzuna:6000990202",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6000990202?utm_medium=api&utm_source=3be4c496",
+      "title": "Join our Talent Community",
+      "company": "Kovai.co",
+      "board": "indeed"
+    },
+    "adzuna:6000795332": {
+      "jobId": "adzuna:6000795332",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6000795332?utm_medium=api&utm_source=3be4c496",
+      "title": "Quality Engineering Lead - Vice President",
+      "company": "Citigroup",
+      "board": "indeed"
+    },
+    "adzuna:6002068579": {
+      "jobId": "adzuna:6002068579",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6002068579?utm_medium=api&utm_source=3be4c496",
+      "title": "IT Delivery",
+      "company": "Infosys Limited",
+      "board": "indeed"
+    },
+    "adzuna:6001437833": {
+      "jobId": "adzuna:6001437833",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6001437833?utm_medium=api&utm_source=3be4c496",
+      "title": "AVD Engineer",
+      "company": "Zensar Technologies",
+      "board": "indeed"
+    },
+    "adzuna:6002068562": {
+      "jobId": "adzuna:6002068562",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6002068562?utm_medium=api&utm_source=3be4c496",
+      "title": "Data Tester (ADF)",
+      "company": "ascendion",
+      "board": "indeed"
     }
   }
 }
