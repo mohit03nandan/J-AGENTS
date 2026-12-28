@@ -49386,6 +49386,78 @@
       "title": "Software Engineering Lead",
       "company": "UnitedHealth Group",
       "board": "indeed"
+    },
+    "adzuna:6023582109": {
+      "jobId": "adzuna:6023582109",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6023582109?utm_medium=api&utm_source=3be4c496",
+      "title": "SDET - AI Engineering",
+      "company": "Cornerstone OnDemand",
+      "board": "indeed"
+    },
+    "adzuna:6023578450": {
+      "jobId": "adzuna:6023578450",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6023578450?utm_medium=api&utm_source=3be4c496",
+      "title": "Quality Engineering Lead - Ai-Led Testing - Vois",
+      "company": "ITJobNotify",
+      "board": "indeed"
+    },
+    "adzuna:6023578444": {
+      "jobId": "adzuna:6023578444",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6023578444?utm_medium=api&utm_source=3be4c496",
+      "title": "Software Engineer Ii, In Test",
+      "company": "ITJobNotify",
+      "board": "indeed"
+    },
+    "adzuna:6023788970": {
+      "jobId": "adzuna:6023788970",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6023788970?utm_medium=api&utm_source=3be4c496",
+      "title": "Senior Test Automation Engineer (Relocation to Malaysia)",
+      "company": "Mudah",
+      "board": "indeed"
+    },
+    "adzuna:6023688724": {
+      "jobId": "adzuna:6023688724",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6023688724?utm_medium=api&utm_source=3be4c496",
+      "title": "Head Of Platform - Engineering (India)",
+      "company": "Rippling",
+      "board": "indeed"
+    },
+    "adzuna:6023578128": {
+      "jobId": "adzuna:6023578128",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6023578128?utm_medium=api&utm_source=3be4c496",
+      "title": "Software Engineer II (Quality) - Consumer Intelligence & Engagement",
+      "company": "PUMA Group",
+      "board": "indeed"
+    },
+    "adzuna:6023578124": {
+      "jobId": "adzuna:6023578124",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6023578124?utm_medium=api&utm_source=3be4c496",
+      "title": "QA Automation - Manager",
+      "company": "State Street",
+      "board": "indeed"
+    },
+    "adzuna:6023683273": {
+      "jobId": "adzuna:6023683273",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6023683273?utm_medium=api&utm_source=3be4c496",
+      "title": "Senior QA Automation Engineer",
+      "company": "Kloudspot",
+      "board": "indeed"
+    },
+    "adzuna:6023578373": {
+      "jobId": "adzuna:6023578373",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6023578373?utm_medium=api&utm_source=3be4c496",
+      "title": "Automation QA Engineer",
+      "company": "EXL",
+      "board": "indeed"
     }
   }
 }
