@@ -49522,6 +49522,46 @@
       "title": "Software Engineer II (Quality) - Consumer Intelligence & Engagement",
       "company": "Puma",
       "board": "indeed"
+    },
+    "adzuna:6024601244": {
+      "jobId": "adzuna:6024601244",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6024601244?utm_medium=api&utm_source=3be4c496",
+      "title": "Playwright Automation Lead",
+      "company": "Zensar Technologies",
+      "board": "indeed"
+    },
+    "adzuna:6024473943": {
+      "jobId": "adzuna:6024473943",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6024473943?utm_medium=api&utm_source=3be4c496",
+      "title": "Test Automation Engineer (Playwright)",
+      "company": "Infosys",
+      "board": "indeed"
+    },
+    "adzuna:6024473650": {
+      "jobId": "adzuna:6024473650",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6024473650?utm_medium=api&utm_source=3be4c496",
+      "title": "SVP and Head of Technology",
+      "company": "HSBC",
+      "board": "indeed"
+    },
+    "adzuna:6024473684": {
+      "jobId": "adzuna:6024473684",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6024473684?utm_medium=api&utm_source=3be4c496",
+      "title": "Lead Software Engineer (QE Automation)",
+      "company": "Williams-Sonoma, Inc.",
+      "board": "indeed"
+    },
+    "adzuna:6024773396": {
+      "jobId": "adzuna:6024773396",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6024773396?utm_medium=api&utm_source=3be4c496",
+      "title": "FBS - Agile Dev Team Member III (QA Automation Engineer)",
+      "company": "Capgemini",
+      "board": "indeed"
     }
   }
 }
