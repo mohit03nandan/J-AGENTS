@@ -50146,6 +50146,54 @@
       "title": "Senior Project Manager",
       "company": "r3 Consultant",
       "board": "indeed"
+    },
+    "adzuna:6028462994": {
+      "jobId": "adzuna:6028462994",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6028462994?utm_medium=api&utm_source=3be4c496",
+      "title": "Application Support Engineer",
+      "company": "Accenture",
+      "board": "indeed"
+    },
+    "adzuna:6028454703": {
+      "jobId": "adzuna:6028454703",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6028454703?utm_medium=api&utm_source=3be4c496",
+      "title": "SDET Engineer",
+      "company": "Innovecture",
+      "board": "indeed"
+    },
+    "adzuna:6028465674": {
+      "jobId": "adzuna:6028465674",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6028465674?utm_medium=api&utm_source=3be4c496",
+      "title": "Test Senior Engineer- networking background is a must",
+      "company": "SonicWall",
+      "board": "indeed"
+    },
+    "adzuna:6028459134": {
+      "jobId": "adzuna:6028459134",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6028459134?utm_medium=api&utm_source=3be4c496",
+      "title": "Test Automation Engineer",
+      "company": "Accenture",
+      "board": "indeed"
+    },
+    "adzuna:6028449783": {
+      "jobId": "adzuna:6028449783",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6028449783?utm_medium=api&utm_source=3be4c496",
+      "title": "Lead Engineer, Testing",
+      "company": "Jobgether",
+      "board": "indeed"
+    },
+    "adzuna:6028463539": {
+      "jobId": "adzuna:6028463539",
+      "status": "discovered",
+      "url": "https://www.adzuna.in/details/6028463539?utm_medium=api&utm_source=3be4c496",
+      "title": "Product Engineering Operational Manager",
+      "company": "Omnidian",
+      "board": "indeed"
     }
   }
 }
